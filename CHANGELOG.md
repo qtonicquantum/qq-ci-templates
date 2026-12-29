@@ -6,6 +6,9 @@ The format is based on Keep a Changelog (https://keepachangelog.com/en/1.1.0/), 
 
 ## [Unreleased]
 
+### Security
+- Pin third-party GitHub Actions to full commit SHAs, add weekly Dependabot updates for github-actions, and set least-privilege workflow permissions (WO-2026-12-29-01 M-04).
+
 ### Added
 - Reusable workflows: qq-quality-gate, qq-cbom-validate, qq-link-check, qq-release.
 - Brand, canonical, trade-secret, and CBOM lint scripts.
