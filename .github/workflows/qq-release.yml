@@ -39,7 +39,7 @@ jobs:
             git log --pretty=format:"- %s (%h)" > dist/CHANGELOG.md
           fi
       - name: Sigstore sign artifacts
-        uses: sigstore/gh-action-sigstore-python@f514d46b907ebcd5bedc05145c03b69c1edd8b46 # v3.0.0
+        uses: sigstore/gh-action-sigstore-python@790bc6befb9d733738f18d8f895854b453640ec9 # v3.5.0
         with:
           inputs: dist/self.cbom.json
       - name: Create GitHub release
